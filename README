@@ -1,0 +1,29 @@
+ Weather Data API (FastAPI Project)
+
+ Project Overview
+This project is a FastAPI-based backend application that processes and provides weather data for Delhi over a span of 20 years.
+
+The system reads weather data from a CSV file, processes it, stores it in a database, and exposes APIs to retrieve and analyze the data.
+
+---
+
+Features
+
+ Process large CSV weather dataset
+ Store structured data in database
+ REST API using FastAPI
+ Fetch weather by date
+ Fetch weather by month (across years)
+ Get temperature statistics (min, median, max)
+
+---
+
+ Tech Stack
+
+- Python 3
+- FastAPI
+- SQLAlchemy
+- Pandas
+- Uvicorn
+
+
